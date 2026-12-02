@@ -1,0 +1,39 @@
+{
+  "ravdess_recordings": 1440,
+  "cremad_recordings": 7442,
+  "original_recordings": 8882,
+  "ravdess_actor_splits": {
+    "train": [
+      1,
+      15,
+      13,
+      19,
+      23,
+      7,
+      11,
+      5,
+      12,
+      24,
+      6,
+      10,
+      20,
+      16,
+      4,
+      18
+    ],
+    "val": [
+      9,
+      21,
+      14,
+      22
+    ],
+    "test": [
+      3,
+      17,
+      8,
+      2
+    ]
+  },
+  "cremad_training_actors": 91,
+  "training_actors": 107
+}

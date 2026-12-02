@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 310" fill="none">
+  <defs>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M1 1h1" stroke="#92b29e" stroke-opacity=".27"/></pattern>
+    <linearGradient id="edge" x1="0" x2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#a4d3af" stop-opacity="0"/><stop offset=".26" stop-color="#9cc9ac" stop-opacity=".7"/><stop offset=".65" stop-color="#bcf1c9"/><stop offset="1" stop-color="#b8d9aa" stop-opacity=".05"/></linearGradient>
+    <radialGradient id="field"><stop stop-color="#74a58b" stop-opacity=".16"/><stop offset="1" stop-color="#74a58b" stop-opacity="0"/></radialGradient>
+    <path id="ring" d="M0 154C98 154 139 152 196 138S266 38 313 46s62 154 108 168 54-61 97-63 65 12 102 12"/>
+  </defs>
+  <ellipse cx="365" cy="154" rx="255" ry="135" fill="url(#field)"/>
+  <path fill="url(#dots)" d="M74 24h546v260H74z"/>
+  <g stroke="#7da68d" opacity=".27"><path d="M128 63v181M309 38v228M490 63v181M95 154h495"/><circle cx="309" cy="154" r="78"/><circle cx="309" cy="154" r="108"/><path d="M302 38h14m-7-7v14m174 199h14m-7-7v14M121 63h14m-7-7v14"/></g>
+  <g stroke="url(#edge)" stroke-width="1">
+    <use href="#ring" transform="translate(0,16) scale(1,.90)" opacity=".16"/>
+    <use href="#ring" transform="translate(0,29) scale(1,.82)" opacity=".25"/>
+    <use href="#ring" transform="translate(0,42) scale(1,.73)" opacity=".38"/>
+    <use href="#ring" transform="translate(0,56) scale(1,.64)" opacity=".58"/>
+    <use href="#ring" transform="translate(0,70) scale(1,.55)" opacity=".70"/>
+    <use href="#ring" transform="translate(0,85) scale(1,.45)" opacity=".83"/>
+    <use href="#ring" stroke-width="1.7"/>
+    <use href="#ring" transform="translate(0,308) scale(1,-1)" stroke-width="1.45" opacity=".85"/>
+    <use href="#ring" transform="translate(0,294) scale(1,-.91)" opacity=".30"/>
+    <use href="#ring" transform="translate(0,279) scale(1,-.82)" opacity=".27"/>
+    <use href="#ring" transform="translate(0,264) scale(1,-.72)" opacity=".43"/>
+    <use href="#ring" transform="translate(0,249) scale(1,-.62)" opacity=".52"/>
+    <use href="#ring" transform="translate(0,235) scale(1,-.53)" opacity=".72"/>
+    <use href="#ring" transform="translate(0,221) scale(1,-.44)" opacity=".86"/>
+  </g>
+  <circle cx="309" cy="154" r="3.1" fill="#b6ddbc"/>
+</svg>

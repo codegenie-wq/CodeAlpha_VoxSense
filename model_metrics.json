@@ -1,0 +1,157 @@
+{
+    "model": "VoxSense CNN V4",
+    "training_samples": 11282,
+    "validation_samples": 240,
+    "test_samples": 240,
+    "validation_accuracy": 0.5708,
+    "validation_macro_f1": 0.5666,
+    "test_accuracy": 0.5875,
+    "test_precision": 0.5821720239479191,
+    "test_recall": 0.578125,
+    "test_macro_f1": 0.5696452947771768,
+    "confusion_matrix": [
+        [
+            7,
+            0,
+            4,
+            1,
+            0,
+            0,
+            0,
+            4
+        ],
+        [
+            9,
+            15,
+            0,
+            4,
+            0,
+            1,
+            3,
+            0
+        ],
+        [
+            4,
+            0,
+            20,
+            0,
+            1,
+            4,
+            1,
+            2
+        ],
+        [
+            1,
+            10,
+            5,
+            9,
+            0,
+            5,
+            2,
+            0
+        ],
+        [
+            1,
+            0,
+            2,
+            1,
+            22,
+            0,
+            6,
+            0
+        ],
+        [
+            0,
+            0,
+            8,
+            1,
+            1,
+            19,
+            1,
+            2
+        ],
+        [
+            0,
+            0,
+            0,
+            1,
+            4,
+            0,
+            27,
+            0
+        ],
+        [
+            0,
+            0,
+            7,
+            0,
+            2,
+            1,
+            0,
+            22
+        ]
+    ],
+    "classification_report": {
+        "Neutral": {
+            "precision": 0.3181818181818182,
+            "recall": 0.4375,
+            "f1-score": 0.3684210526315789,
+            "support": 16.0
+        },
+        "Calm": {
+            "precision": 0.6,
+            "recall": 0.46875,
+            "f1-score": 0.5263157894736842,
+            "support": 32.0
+        },
+        "Happy": {
+            "precision": 0.43478260869565216,
+            "recall": 0.625,
+            "f1-score": 0.5128205128205128,
+            "support": 32.0
+        },
+        "Sad": {
+            "precision": 0.5294117647058824,
+            "recall": 0.28125,
+            "f1-score": 0.3673469387755102,
+            "support": 32.0
+        },
+        "Angry": {
+            "precision": 0.7333333333333333,
+            "recall": 0.6875,
+            "f1-score": 0.7096774193548387,
+            "support": 32.0
+        },
+        "Fearful": {
+            "precision": 0.6333333333333333,
+            "recall": 0.59375,
+            "f1-score": 0.6129032258064516,
+            "support": 32.0
+        },
+        "Disgust": {
+            "precision": 0.675,
+            "recall": 0.84375,
+            "f1-score": 0.75,
+            "support": 32.0
+        },
+        "Surprised": {
+            "precision": 0.7333333333333333,
+            "recall": 0.6875,
+            "f1-score": 0.7096774193548387,
+            "support": 32.0
+        },
+        "accuracy": 0.5875,
+        "macro avg": {
+            "precision": 0.5821720239479191,
+            "recall": 0.578125,
+            "f1-score": 0.5696452947771768,
+            "support": 240.0
+        },
+        "weighted avg": {
+            "precision": 0.5997713709989925,
+            "recall": 0.5875,
+            "f1-score": 0.5830602442535501,
+            "support": 240.0
+        }
+    }
+}
